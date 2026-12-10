@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Countries &amp; Capitals</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <header class="page-header">
+      <h1>Countries &amp; Capitals</h1>
+      <p class="subtitle">Browse and search live country and capital data from around the world.</p>
+    </header>
+
+    <div class="controls">
+      <div class="search-box">
+        <label for="search">Search by country or capital:</label>
+        <div class="input-row">
+          <input id="search" type="search" placeholder="e.g. Nigeria or Abuja" />
+          <button id="clear-btn" type="button" hidden>Clear</button>
+        </div>
+      </div>
+
+      <p id="status" class="status-badge">Loading countries...</p>
+    </div>
+
+    <ul id="country-list"></ul>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
