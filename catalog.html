@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Live Fashion Catalog | Week 10</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <header>
+    <nav class="nav-links" aria-label="Main navigation">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="project.html">Projects</a>
+  <a href="catalog.html" aria-current="page">Catalog</a>
+  <a href="contact.html">Contact</a>
+</nav>
+  </header>
+
+  <main>
+    <section class="catalog-header">
+      <h1>Live Fashion &amp; Accessories Catalog</h1>
+      <p>Real-time items fetched from a public API using <code>async/await</code>.</p>
+
+      <div class="controls">
+        <input
+          type="search"
+          id="searchInput"
+          placeholder="Search items by name..."
+          aria-label="Search items by name"
+        />
+
+        <select id="categoryFilter" aria-label="Filter by category">
+          <option value="all">All Categories</option>
+          <option value="women's clothing">Women's Clothing</option>
+          <option value="men's clothing">Men's Clothing</option>
+          <option value="jewelery">Jewelry</option>
+        </select>
+      </div>
+    </section>
+
+    <!-- Loading, error, or empty status messages appear here -->
+    <p id="statusMessage" role="status" aria-live="polite">Loading items...</p>
+
+    <!-- API product cards will be rendered here by JavaScript -->
+    <section id="catalogGrid" class="catalog-grid" aria-label="Product catalog"></section>
+  </main>
+
+  <script src="catalog.js"></script>
+</body>
+</html>
