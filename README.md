@@ -1,31 +1,62 @@
-# fip-assignments-
+# Maison Studio — Fashion Brand & Production Planner
 
-## Layout Decisions: Flexbox vs. CSS Grid
+A responsive, multi-page fashion brand website and interactive studio planner built with semantic HTML5, CSS3, and vanilla JavaScript.
 
-- **Flexbox**: Used for 1D (one-dimensional) layouts like the navigation bar and footer to align items along a single row or column with clean spacing and alignment.
-- **CSS Grid**: Used for 2D (two-dimensional) layouts like the product showcase grid, where control over both rows and columns simultaneously is needed.
+## Live Demo
+[View Live Site on GitHub Pages](https://fatitiauwalu.github.io/fip-assignments-/)
+
+## Pages & Features
+
+- **Home (`index.html`):** Brand showcase with responsive navigation, dark mode toggle, and interactive sizing/notifications.
+- **About (`about.html`):** Brand story, craftsmanship focus, and studio overview.
+- **Contact (`contact.html`):** Interactive inquiry form with live JavaScript input validation.
+- **Projects (`project.html`):** Wardrobe & Campaign Board powered by `localStorage`:
+  - Add production, fit check, and editorial tasks as structured objects inside an array.
+  - Edit existing item titles, mark items as completed, and delete items.
+  - Filter tasks by **All Items**, **In Progress**, or **Done**.
+  - Automatic persistence across browser refreshes via `localStorage`.
+
+## Technologies Used
+- HTML5
+- CSS3 (Flexbox, Grid, Dark Mode, Mobile-First Responsive Design)
+- JavaScript (DOM Manipulation, Form Validation, Array Methods, `localStorage`)
+
+## Author
+**Fatiti Auwalu** — FlexiSAF Internship Program (Frontend Development Track)
 
 
-## Week 5: Responsive Design Updates
-* **Mobile-First Foundation:** Added responsive image constraints (`max-width: 100%`) and touch-friendly targets (minimum 44x44px padding) for better accessibility.
-* **Tablet Breakpoint (`min-width: 768px`):** Adjusted the navigation layout to horizontal flexbox and expanded product/feature cards into a 2-column grid.
-* **Desktop Breakpoint (`min-width: 1024px`):** Expanded product/feature grids to 3 columns for larger desktop monitors.
-* **Testing:** Verified layouts using Chrome DevTools Device Mode across mobile, tablet, and desktop viewports.
+# AURA Fashion
 
+A responsive, multi-page fashion website built with HTML, CSS, and JavaScript as part of the FlexiSAF Internship Program (Website Design track).
 
-# AURA Fashion Website
+## Live Website
+[View Live Site](https://fatitiauwalu.github.io/fip-assignments-/)
+*(Replace with your Vercel or GitHub Pages URL if different)*
 
-A modern, responsive e-commerce fashion site developed as part of the Web Development Internship Program.
+## Project Summary
+**AURA Fashion** showcases a modern clothing brand experience across five connected pages:
+- **Home (`index.html`)** — Brand introduction and featured highlights.
+- **Catalog (`catalog.html`)** — Product browsing with interactive size selection.
+- **Project (`project.html`)** — Overview of the design and build process.
+- **About (`about.html`)** — Brand story and identity.
+- **Contact (`contact.html`)** — Contact form with live JavaScript validation.
 
-## Project Features
-- **Responsive Layout**: Designed mobile-first with adaptive layouts for tablet (~768px) and desktop (~1024px) devices.
-- **Multi-page Structure**: Includes Home (`index.html`), About (`about.html`), and Contact (`contact.html`) pages.
-- **Flexbox & CSS Grid**: Styled using Flexbox for navigation and CSS Grid for product item showcases.
+## Key Features
+- Responsive layout tested across desktop and mobile screen sizes.
+- Consistent navigation, typography, and color palette across all pages.
+- Interactive **dark mode** toggle and **mobile navigation** menu.
+- **Size selector** and **toast notifications** for instant user feedback.
+- Live **form validation** on the contact page.
+- Accessibility basics: descriptive `alt` text on images, paired `<label>` elements for form inputs, and visible keyboard focus states.
 
-## Project Structure
-```text
-├── index.html       # Main landing page
-├── about.html       # Brand about page
-├── contact.html     # Contact and inquiry form page
-├── index.css        # Central stylesheet with media queries
-├── .gitignore       # System ignore list
+## Technologies Used
+- HTML5
+- CSS3
+- JavaScript (Vanilla)
+- Git & GitHub Pages
+
+## What I Would Improve Next
+- Add a working shopping bag/cart using `localStorage` so selected items persist across page refreshes.
+- Implement category filtering and search on the catalog page.
+- Connect the contact form to a backend service (such as Formspree) to send real email submissions.
+- Optimize image sizes (e.g., WebP format) for even faster loading on mobile networks.
